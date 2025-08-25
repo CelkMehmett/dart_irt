@@ -1,0 +1,25 @@
+name: dart_irt
+description: >
+  A pure Dart library for Item Response Theory (IRT).  
+  Implements Rasch (1PL), 2PL, 3PL dichotomous models,  
+  polytomous RSM/PCM, EM/MML estimation, CAT helpers, DIF analysis,  
+  person estimators (EAP, MLE, WLE), fit indices and simulation utilities.  
+
+version: 0.0.1
+homepage: https://github.com/CelkMehmett/dart_irt
+repository: https://github.com/CelkMehmett/dart_irt
+issue_tracker: https://github.com/CelkMehmett/dart_irt/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  # No external dependencies (pure Dart)
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
+
+# Örnek yayıncı bilgisi (pub.dev için doldurulmalı)
+publish_to: none # test için. Gerçek yayın için bu satırı kaldır
+
